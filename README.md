@@ -1,5 +1,7 @@
 # podcast-ad-removal
 
+Quick vibe code to make my podcasts more enjoyable. When I looked for a tool to do this everyone was using wispr and an LLM to detect ads which did not seem very elegant. I get the need for heavy AI solutions with tight ad integration, but the majority of ads are spliced in and can be detected way more efficiently.
+
 Find and strip repeated ad segments from a podcast archive.
 
 No transcription, no LLM. Ads are detected by the fact that the same audio
